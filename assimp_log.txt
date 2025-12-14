@@ -1,0 +1,85 @@
+Info,  T0: this is my info-call
+Info,  T0: Load ./data/models/gl-14.3ds
+Debug, T0: Assimp 6.0.0 <unknown architecture> gcc shared singlethreadedsingle : 
+Info,  T0: Found a matching importer for this file format: Discreet 3DS Importer.
+Info,  T0: Import root directory is './data/models/'
+Info,  T0: 3DS file format version: 3
+Warn,  T0: 3DS: Skipping TCB animation info
+Info,  T0: 3DS: Flipping mesh X-Axis
+Debug, T0: UpdateImporterScale scale set: 1
+Info,  T0: Entering post processing pipeline
+Debug, T0: RemoveRedundantMatsProcess begin
+Info,  T0: RemoveRedundantMatsProcess finished. Removed 9 redundant and 0 unused materials.
+Debug, T0: GenUVCoordsProcess begin
+Debug, T0: GenUVCoordsProcess finished
+Debug, T0: TriangulateProcess begin
+Debug, T0: TriangulateProcess finished. There was nothing to be done.
+Debug, T0: FindDegeneratesProcess begin
+Debug, T0: FindDegeneratesProcess finished
+Debug, T0: SortByPTypeProcess begin
+Info,  T0: Points: 0, Lines: 0, Triangles: 23, Polygons: 0 (Meshes, X = removed)
+Debug, T0: SortByPTypeProcess finished
+Debug, T0: FindInvalidDataProcess begin
+Info,  T0: FindInvalidDataProcess finished. Found issues ...
+Debug, T0: SplitLargeMeshesProcess_Triangle begin
+Debug, T0: SplitLargeMeshesProcess_Triangle finished. There was nothing to do
+Info,  T0: SplitLargeMeshesProcess_Triangle finished. Meshes have been split
+Debug, T0: Generate spatially-sorted vertex cache
+Debug, T0: GenVertexNormalsProcess begin
+Debug, T0: GenVertexNormalsProcess finished. Normals are already there
+Debug, T0: CalcTangentsProcess begin
+Error, T0: Failed to compute tangents; need UV data in channel0
+Info,  T0: CalcTangentsProcess finished. Tangents have been calculated
+Debug, T0: JoinVerticesProcess begin
+Debug, T0: Mesh 0 (0) | Verts in: 360 out: 142 | ~60.5556%
+Debug, T0: Mesh 1 (1) | Verts in: 72 out: 26 | ~63.8889%
+Debug, T0: Mesh 2 (2) | Verts in: 360 out: 142 | ~60.5556%
+Debug, T0: Mesh 3 (3) | Verts in: 72 out: 26 | ~63.8889%
+Debug, T0: Mesh 4 (4) | Verts in: 168 out: 64 | ~61.9048%
+Debug, T0: Mesh 5 (5) | Verts in: 69 out: 35 | ~49.2754%
+Debug, T0: Mesh 6 (6) | Verts in: 51 out: 21 | ~58.8235%
+Debug, T0: Mesh 7 (7) | Verts in: 63 out: 31 | ~50.7937%
+Debug, T0: Mesh 8 (8) | Verts in: 57 out: 22 | ~61.4035%
+Debug, T0: Mesh 9 (9) | Verts in: 528 out: 191 | ~63.8258%
+Debug, T0: Mesh 10 (10) | Verts in: 48 out: 17 | ~64.5833%
+Debug, T0: Mesh 11 (11) | Verts in: 1056 out: 355 | ~66.3826%
+Debug, T0: Mesh 12 (12) | Verts in: 144 out: 46 | ~68.0556%
+Debug, T0: Mesh 13 (13) | Verts in: 144 out: 46 | ~68.0556%
+Debug, T0: Mesh 14 (14) | Verts in: 144 out: 49 | ~65.9722%
+Debug, T0: Mesh 15 (15) | Verts in: 144 out: 51 | ~64.5833%
+Debug, T0: Mesh 16 (16) | Verts in: 6 out: 4 | ~33.3333%
+Debug, T0: Mesh 17 (17) | Verts in: 6 out: 4 | ~33.3333%
+Debug, T0: Mesh 18 (18) | Verts in: 6 out: 6 | ~0%
+Debug, T0: Mesh 19 (19) | Verts in: 6 out: 6 | ~0%
+Debug, T0: Mesh 20 (20) | Verts in: 36 out: 24 | ~33.3333%
+Debug, T0: Mesh 21 (21) | Verts in: 36 out: 24 | ~33.3333%
+Debug, T0: Mesh 22 (22) | Verts in: 36 out: 24 | ~33.3333%
+Info,  T0: JoinVerticesProcess finished | Verts in: 3612 out: 1356 | ~62.4585
+Debug, T0: SplitLargeMeshesProcess_Vertex begin
+Debug, T0: SplitLargeMeshesProcess_Vertex finished. There was nothing to do
+Debug, T0: LimitBoneWeightsProcess begin
+Debug, T0: LimitBoneWeightsProcess end
+Debug, T0: ImproveCacheLocalityProcess begin
+Debug, T0: Mesh 0| ACMR in: 1.975 out: 1 | average ACMR 49.3671
+Debug, T0: Mesh 1| ACMR in: 1.125 out: 1 | average ACMR 11.1111
+Debug, T0: Mesh 2| ACMR in: 1.975 out: 1 | average ACMR 49.3671
+Debug, T0: Mesh 3| ACMR in: 1.125 out: 1 | average ACMR 11.1111
+Debug, T0: Mesh 4| ACMR in: 1.80357 out: 1 | average ACMR 44.5545
+Debug, T0: Mesh 5| ACMR in: 1.73913 out: 1 | average ACMR 42.5
+Debug, T0: Mesh 6| ACMR in: 1.23529 out: 1 | average ACMR 19.0476
+Debug, T0: Mesh 7| ACMR in: 1.66667 out: 1 | average ACMR 40
+Debug, T0: Mesh 8| ACMR in: 1.15789 out: 1 | average ACMR 13.6364
+Debug, T0: Mesh 9| ACMR in: 1.89205 out: 1 | average ACMR 47.1471
+Debug, T0: Mesh 10| ACMR in: 1.1875 out: 1 | average ACMR 15.7895
+Debug, T0: Mesh 11| ACMR in: 1.8892 out: 1 | average ACMR 47.0677
+Debug, T0: Mesh 12| ACMR in: 1.66667 out: 1 | average ACMR 40
+Debug, T0: Mesh 13| ACMR in: 1.66667 out: 1 | average ACMR 40
+Debug, T0: Mesh 14| ACMR in: 1.66667 out: 1 | average ACMR 40
+Debug, T0: Mesh 15| ACMR in: 1.6875 out: 1 | average ACMR 40.7407
+Debug, T0: Mesh 20| ACMR in: 2 out: 2 | average ACMR 0
+Debug, T0: Mesh 21| ACMR in: 2 out: 2 | average ACMR 0
+Debug, T0: Mesh 22| ACMR in: 2 out: 2 | average ACMR 0
+Info,  T0: Cache relevant are 19 meshes (1196 faces). Average output ACMR is 1.0301
+Debug, T0: ImproveCacheLocalityProcess finished. 
+Info,  T0: Leaving post processing pipeline
+Info,  T0: Import of scene ./data/models/gl-14.3ds succeeded.

@@ -1,0 +1,3 @@
+/Users/leon/repos/cgame/CMakeFiles/CGame.dir
+/Users/leon/repos/cgame/CMakeFiles/edit_cache.dir
+/Users/leon/repos/cgame/CMakeFiles/rebuild_cache.dir

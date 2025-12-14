@@ -1,0 +1,4 @@
+DEBUG: CModel::InitialModel called with path=./data/models/ name=gl-14.3ds
+DEBUG: Processing texture filename: ''
+DEBUG: Processing texture filename: 'GL-14_C2.TGA'
+DEBUG: Processing texture filename: 'GL-14_CH.TGA'
